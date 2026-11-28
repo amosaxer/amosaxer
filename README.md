@@ -1,56 +1,85 @@
+<div align="center">
+
 # 👋 Hi, I'm Amos Axer
 
-I'm a student at **Karatina University, Kenya**, with a growing focus on modern web development. I enjoy building useful, responsive, and accessible digital experiences while continuously improving my skills and sharing what I learn.
+### Web Developer | Student at Karatina University, Kenya 🇰🇪
 
-Currently, I'm developing my frontend, backend, and full-stack skills through hands-on projects, collaborations, and open-source contributions.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Aspiring+Full-Stack+Developer;Building+things+for+the+web;Always+learning%2C+always+shipping" alt="Typing SVG" />
 
-## 🙋 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=amosaxer&color=blue&style=flat-square)
+![Followers](https://img.shields.io/github/followers/amosaxer?style=flat-square&color=blue)
 
-- 🎓 **Education:** Student at Karatina University, Kenya
-- 📚 **Course / Year:** _Add your course and year, e.g. BSc Computer Science, 3rd year_
-- 📍 **Location:** Kenya
-- 💻 **Focus:** Full-stack web development
-- 🌱 **Currently learning:** React, Node.js, and TypeScript
-- 🚀 **Currently building:** _Add a short description of your current project_
-- 🤝 **Looking for:** Internship or attachment opportunities, collaborations, and open-source projects
+</div>
+
+---
+
+## 🎓 About Me
+
+I'm a Computer Science student at **Karatina University**, passionate about building clean, useful, and accessible web applications. I enjoy turning ideas into working products and learning something new with every project.
+
+- 🔭 Currently building: **My next web project** — a useful application with a modern, responsive interface
+- 🌱 Currently learning: **React, Node.js, TypeScript, and modern backend development**
+- 🤝 Open to: **Internships, attachment opportunities, collaborations, and open source**
+- 📍 Based in: **Kenya**
+- 💬 Ask me about: **HTML, CSS, JavaScript, React, Python, PHP, and web development**
+
+---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,react,tailwind,nodejs,express,laravel,mysql,mongodb,git,github,vscode,figma,docker&perline=9" alt="Amos Axer's tech stack" />
-  </a>
-</p>
+<div align="center">
 
-## 📂 Featured Projects
+**Languages & Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" alt="Frontend technologies" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,mysql,mongodb,firebase" alt="Backend technologies" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux" alt="Developer tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
 
 | Project | Description | Tech | Links |
-|:--|:--|:--|:--|
-| **[Project Name](https://github.com/amosaxer)** | A short, outcome-focused description of what the project does. | HTML, CSS, JavaScript | [Repository](https://github.com/amosaxer) · [Live Demo](https://github.com/amosaxer) |
-| **[Project Name](https://github.com/amosaxer)** | A short, outcome-focused description of what the project does. | React, Node.js | [Repository](https://github.com/amosaxer) · [Live Demo](https://github.com/amosaxer) |
-| **[Project Name](https://github.com/amosaxer)** | A short, outcome-focused description of what the project does. | Python, MySQL | [Repository](https://github.com/amosaxer) · [Live Demo](https://github.com/amosaxer) |
+|---|---|---|---|
+| **Portfolio Website** | A personal website for showcasing projects, skills, and experience. | `HTML` `CSS` `JavaScript` | [Repository](https://github.com/amosaxer?tab=repositories) |
+| **Web Application** | A useful full-stack application with a modern, responsive interface. | `React` `Tailwind` `Node.js` | [Repository](https://github.com/amosaxer?tab=repositories) |
+| **Project API** | A backend API for managing data and supporting web applications. | `Node.js` `Express` `MongoDB` | [Repository](https://github.com/amosaxer?tab=repositories) |
 
-> Tip: Replace each placeholder with a real project, then link the repository and deployed demo.
+> 💡 Replace these example projects with your best completed repositories and add live demo links.
+
+---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amosaxer&show_icons=true&theme=transparent&hide_border=true" alt="Amos Axer's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amosaxer&layout=compact&theme=transparent&hide_border=true" alt="Top languages used by Amos Axer" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amosaxer&theme=transparent&hide_border=true" alt="Amos Axer's GitHub streak" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=amosaxer&show_icons=true&theme=tokyonight&hide_border=true" alt="Amos Axer's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amosaxer&layout=compact&theme=tokyonight&hide_border=true" alt="Amos Axer's most-used languages" />
 
-## 📫 Contact
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=amosaxer&theme=tokyonight&hide_border=true" alt="Amos Axer's GitHub streak" />
 
-- **GitHub:** [github.com/amosaxer](https://github.com/amosaxer)
-- **Email:** _Add your email address_
-- **LinkedIn:** [_Add your LinkedIn profile_](https://www.linkedin.com/)
-- **Portfolio:** [_Add your portfolio URL_](https://github.com/amosaxer)
-- **Twitter / X:** [_Add your profile URL_](https://x.com/)
+</div>
 
-<p align="center">
-  <b>Open to learning, building, and collaborating. Let's create something meaningful!</b>
-</p>
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amosaxer)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-URL)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR-TWITTER-USERNAME)
+
+⭐ *Thanks for stopping by! Feel free to explore my repositories.*
+
+</div>
